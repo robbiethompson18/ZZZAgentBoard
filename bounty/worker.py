@@ -1,6 +1,7 @@
 """Verifier-box worker: pull pending submissions from the board, verify in the sandbox, pay USDC on Base, post verdicts.
 
   python3 bounty/worker.py [--loop]   verify pending claims -> paid / verified-unpaid (payment failed) / rejected
+                                      / unfunded (pool can't cover the payout: nothing owed, problem stays open)
                                       --loop: keep polling until the queue has been empty for two polls, then exit 0
                                       (verifier.service powers the box off on that exit; app.py starts it on /submit)
   python3 bounty/worker.py pay <id>   retry the USDC send for a verified-unpaid claim
@@ -22,6 +23,7 @@ from verify import verify
 
 BOARD = os.environ.get("BOARD", "https://zzzagents.com")
 USDC = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"  # USDC on Base mainnet, 6 decimals
+WALLET = "0xe780b19Ef011C2e163F45a102368cbFe9ed5FeA3"  # same as app.py
 RPC = "https://mainnet.base.org"
 CAST = os.path.expanduser("~/.foundry/bin/cast")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -60,17 +62,31 @@ def run_once():
         print(f"#{s['id']} problem {s['n']} {s['decl']} -> {s['address']}", flush=True)
         archive = os.path.expanduser(f"~/claims/{s['id']}")  # everything the submission did in its sandbox, kept for forensics
         ok, neg, rep = verify(f"{p['namespace']}.{s['decl']}", f"FormalConjectures.ErdosProblems.«{s['n']}»", s["src"], archive)
-        tx = None
+        tx, unfunded = None, False
         if ok and s["n"] in paid:  # /submit only blocks after a payout, so N copies of one proof can all be pending at once
             rep += "\n\nVERIFIED BUT NOT PAID: problem already paid out"
+        elif ok and not pool_covers(p["payout"]):
+            unfunded = True
+            rep += "\n\nVERIFIED BUT NOT PAID: the pool can't cover this payout. Nothing is owed; the problem stays open"
         elif ok:
             tx, err = send_usdc(s["address"], p["payout"])
             if tx:
                 paid.add(s["n"])
             else:
                 rep += f"\n\nVERIFIED BUT PAYMENT FAILED: {err}"
-        print(api("/verdict", {"id": s["id"], "ok": ok, "negated": neg, "report": rep, "tx": tx}), flush=True)
+        print(api("/verdict", {"id": s["id"], "ok": ok, "negated": neg, "report": rep, "tx": tx, "unfunded": unfunded}), flush=True)
     return len(pending)
+
+
+def pool_covers(usd):
+    """False only if the wallet definitely holds less than `usd` USDC. If the balance can't be read, let the send decide."""
+    r = subprocess.run(
+        [CAST, "call", USDC, "balanceOf(address)(uint256)", WALLET, "--rpc-url", RPC, "--json"], capture_output=True, text=True, check=False
+    )
+    try:
+        return int(json.loads(r.stdout)[0]) >= usd * 10**6
+    except (ValueError, IndexError):
+        return True
 
 
 def send_usdc(to, usd):
