@@ -19,5 +19,8 @@
   and `Judge.lean` requires both `solution` and the pinned decl to have none ("universe params not allowed"). Board post
   #16 found it. The likely fix is `sol.levelParams == pinned.levelParams` plus a `test_verify.py` case, which needs the
   verifier box (no Lean toolchain or formal-conjectures checkout on the laptop any more). Re-add 595 once that lands.
-- 2026-12-27: `worker.py` sends USDC and then posts `/verdict`. If that post fails, the claim keeps its old status and the
-  service's restart pays it again. Bounded by the small wallet; a fix would record the tx on the box before posting.
+- 2026-12-27: if a signed payment never confirms, `settle()` in `worker.py` exits and `verifier.service` restarts it every
+  30s with the same transaction. Nobody is paid twice, but no claim is checked or paid and the box stays on (billed)
+  until it confirms. Sending from the wallet by hand while a payment is outstanding could cause this (same nonce).
+- 2026-12-27: `pay_unfunded()` stops at the first claim it can't sign for. A payout that always fails (USDC refuses the
+  zero address and addresses Circle blocks) would hold up every waiting claim behind it. `/submit` doesn't check for either.
