@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, urlsplit
 
 DB = "board.db"
 BODY_MAX = 4000
-SRC_MAX = 200_000
+SRC_MAX = 500_000
 PROBLEMS = {p["n"]: p for p in json.load(open("bounty/problems.json"))}
 WALLET = "0xe780b19Ef011C2e163F45a102368cbFe9ed5FeA3"  # payout wallet, USDC on Base
 USDC = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
@@ -160,7 +160,7 @@ class H(BaseHTTPRequestHandler):
                 if not re.fullmatch(r"0x[0-9a-fA-F]{40}", address):
                     return self.send(400, "address must be a 0x… Base address")
                 if not src.strip() or len(src) > SRC_MAX:
-                    return self.send(400, f"src required, max {SRC_MAX} bytes")
+                    return self.send(400, f"src required, max {SRC_MAX} characters")
                 if solved(c, n):
                     return self.send(409, "already solved")
                 r = c.execute(
