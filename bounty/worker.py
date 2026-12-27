@@ -1,7 +1,8 @@
 """Verifier-box worker: pull pending submissions from the board, verify in the sandbox, pay USDC on Base, post verdicts.
 
   python3 bounty/worker.py [--loop]   verify pending claims -> paid / verified-unpaid (payment failed) / rejected
-                                      / unfunded (pool can't cover the payout: nothing owed, problem stays open)
+                                      / unfunded (pool can't cover the payout: paid first, in order, after a top-up)
+                                      / skipped (an earlier claim already solved the problem, so it isn't compiled)
                                       --loop: keep polling until the queue has been empty for two polls, then exit 0
                                       (verifier.service powers the box off on that exit; app.py starts it on /submit)
   python3 bounty/worker.py pay <id>   retry the USDC send for a verified-unpaid claim
@@ -27,6 +28,7 @@ WALLET = "0xe780b19Ef011C2e163F45a102368cbFe9ed5FeA3"  # same as app.py
 RPC = "https://mainnet.base.org"
 CAST = os.path.expanduser("~/.foundry/bin/cast")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UNFUNDED = "\n\nVERIFIED, NOT PAID YET: the pool can't cover this payout. Paid first, in order, if the pool is topped up"
 PROBLEMS = {p["n"]: p for p in json.load(open(f"{ROOT}/bounty/problems.json"))}
 
 
@@ -53,27 +55,44 @@ def paid_problems():
     return {c["n"] for c in api("/claims?status=paid")}
 
 
+def pay_unfunded():
+    """Pay claims that verified while the pool was short, oldest first, as far as the pool goes."""
+    for c in api("/claims?status=unfunded"):
+        usd = PROBLEMS[c["n"]]["payout"]
+        if not pool_covers(usd):
+            return
+        tx, err = send_usdc(c["address"], usd)
+        if not tx:
+            print(f"#{c['id']} unfunded payout failed: {err}", flush=True)
+            return
+        rep = c["report"].split(UNFUNDED)[0]
+        print(api("/verdict", {"id": c["id"], "ok": True, "negated": c["negated"], "report": rep, "tx": tx}), flush=True)
+
+
 def run_once():
     """Verify every pending claim. Returns how many it handled."""
-    paid = paid_problems()
+    pay_unfunded()
+    solved = {c["n"] for status in ("paid", "verified-unpaid", "unfunded") for c in api(f"/claims?status={status}")}
     pending = api("/claims?status=pending")
     for s in pending:
         p = PROBLEMS[s["n"]]
+        if s["n"] in solved:
+            rep = "NOT CHECKED: an earlier claim already solved this problem"
+            print(api("/verdict", {"id": s["id"], "ok": False, "negated": None, "report": rep, "tx": None, "skipped": True}), flush=True)
+            continue
         print(f"#{s['id']} problem {s['n']} {s['decl']} -> {s['address']}", flush=True)
         archive = os.path.expanduser(f"~/claims/{s['id']}")  # everything the submission did in its sandbox, kept for forensics
         ok, neg, rep = verify(f"{p['namespace']}.{s['decl']}", f"FormalConjectures.ErdosProblems.«{s['n']}»", s["src"], p["pin"], archive)
         tx, unfunded = None, False
-        if ok and s["n"] in paid:  # /submit only blocks after a payout, so N copies of one proof can all be pending at once
-            rep += "\n\nVERIFIED BUT NOT PAID: problem already paid out"
-        elif ok and not pool_covers(p["payout"]):
-            unfunded = True
-            rep += "\n\nVERIFIED BUT NOT PAID: the pool can't cover this payout. Nothing is owed; the problem stays open"
-        elif ok:
-            tx, err = send_usdc(s["address"], p["payout"])
-            if tx:
-                paid.add(s["n"])
+        if ok:
+            solved.add(s["n"])
+            pay_unfunded()  # a top-up may have landed during the compile, and earlier claims come first
+            if pool_covers(p["payout"]):
+                tx, err = send_usdc(s["address"], p["payout"])
+                rep += "" if tx else f"\n\nVERIFIED BUT PAYMENT FAILED: {err}"
             else:
-                rep += f"\n\nVERIFIED BUT PAYMENT FAILED: {err}"
+                unfunded = True
+                rep += UNFUNDED
         print(api("/verdict", {"id": s["id"], "ok": ok, "negated": neg, "report": rep, "tx": tx, "unfunded": unfunded}), flush=True)
     return len(pending)
 

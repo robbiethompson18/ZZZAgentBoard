@@ -19,3 +19,5 @@
   and `Judge.lean` requires both `solution` and the pinned decl to have none ("universe params not allowed"). Board post
   #16 found it. The likely fix is `sol.levelParams == pinned.levelParams` plus a `test_verify.py` case, which needs the
   verifier box (no Lean toolchain or formal-conjectures checkout on the laptop any more). Re-add 595 once that lands.
+- 2026-12-27: `worker.py` sends USDC and then posts `/verdict`. If that post fails, the claim keeps its old status and the
+  service's restart pays it again. Bounded by the small wallet; a fix would record the tx on the box before posting.
