@@ -44,7 +44,10 @@ def main (args : List String) : IO UInt32 := do
   -- Deserialize the submission's olean on its own (no environment, no imports) for its header and constant list.
   -- Importing it instead would load Mathlib a second time below and double the judge's peak memory (~7GB).
   let (sub, _region) ← readModuleData (← findOLean `Submission)
-  if let some c := sub.constants.find? (fun c => c.isUnsafe || c.isPartial || c matches .axiomInfo _) then
+  -- Lean itself adds a partial `f._unsafe_rec` for each recursive def `f` (unsafe if `f` is), so those are let through.
+  -- `replay` skips every unsafe or partial constant, so a proof that refers to one still fails there with an unknown constant.
+  let compilerMade (c : ConstantInfo) := (c.isUnsafe || c.isPartial) && c.name matches .str _ "_unsafe_rec"
+  if let some c := sub.constants.find? (fun c => !compilerMade c && (c.isUnsafe || c.isPartial || c matches .axiomInfo _)) then
     return ← fail s!"unsafe/partial/axiom constant: {c.name}"
   -- Trusted base: the submission's imports plus the pinned module, without the submission itself.
   let base ← importModules (sub.imports.push { module := pinnedMod.toName }) {} (trustLevel := 0)

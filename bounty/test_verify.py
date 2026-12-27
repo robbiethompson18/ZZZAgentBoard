@@ -40,6 +40,31 @@ CASES = [
     ("no-solution", ADD_COMM, (False, False), "theorem other : ∀ n m : Nat, n + m = m + n := Nat.add_comm\n"),
     ("unsafe", ADD_COMM, (False, False), "unsafe def evil : Nat := 0\ntheorem solution : ∀ n m : Nat, n + m = m + n := Nat.add_comm\n"),
     (
+        "honest-recursion",
+        ADD_COMM,
+        (True, False),
+        (
+            "def double : Nat → Nat\n  | 0 => 0\n  | n + 1 => double n + 2\ntheorem double_zero : double 0 = 0 := rfl\n"
+            "theorem solution : ∀ n m : Nat, n + m = m + n := fun n m => by have := double_zero; exact Nat.add_comm n m\n"
+        ),
+    ),
+    # A looping constant "proves" anything. skipKernelTC writes it, and a theorem citing it, into the olean.
+    *(
+        (
+            f"{safety}-rec-forged",
+            ADD_COMM,
+            (False, False),
+            (
+                "import Lean\nopen Lean\nset_option debug.skipKernelTC true in\nrun_cmd Elab.Command.liftCoreM do\n"
+                "  let type := (← getConstInfo ``Nat.add_comm).type\n"
+                "  let value := mkConst `evil._unsafe_rec\n"
+                f"  addDecl (.mutualDefnDecl [{{ name := `evil._unsafe_rec, levelParams := [], type, value, hints := .opaque, safety := .{safety} }}])\n"
+                "  addDecl (.thmDecl { name := `solution, levelParams := [], type, value })\n"
+            ),
+        )
+        for safety in ("unsafe", "partial")
+    ),
+    (
         "initialize-no-run",
         ADD_COMM,
         (True, False),

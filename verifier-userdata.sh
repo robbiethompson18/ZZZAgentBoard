@@ -14,7 +14,7 @@ export PATH=\$HOME/.elan/bin:\$PATH
 mkdir -p repos && cd repos
 while read dir commit; do
   git clone https://github.com/google-deepmind/formal-conjectures \$dir
-  # </dev/null: lake must not eat the list. One non-Erdős file (Wikipedia.MapFolding) fails at d3dbc6f, so check the Erdős oleans instead.
+  # </dev/null: lake must not eat the list. At d3dbc6f Wikipedia.MapFolding failed on this 8 GB box, probably out of memory, so check the Erdős oleans instead.
   (cd \$dir && git checkout \$commit && lake exe cache get </dev/null && { lake build </dev/null || true; }
    [ \$(ls FormalConjectures/ErdosProblems/*.lean | wc -l) = \$(ls .lake/build/lib/lean/FormalConjectures/ErdosProblems/*.olean | wc -l) ])
 done <<PINS
