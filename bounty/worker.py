@@ -8,7 +8,7 @@
 
 Secrets come from Secrets Manager (`zzz/worker-token`, `zzz/wallet` = {"ADDRESS","PRIVATE_KEY"}) via the instance
 role, or from secret/ files when those exist (laptop). Needs ~/.foundry/bin/cast for `pay`, and formal-conjectures
-built at FC_COMMIT plus the judge binary for verification (see verify.py).
+built at each commit in pins.json plus a judge binary per pin for verification (see verify.py).
 """
 
 import json
@@ -61,7 +61,7 @@ def run_once():
         p = PROBLEMS[s["n"]]
         print(f"#{s['id']} problem {s['n']} {s['decl']} -> {s['address']}", flush=True)
         archive = os.path.expanduser(f"~/claims/{s['id']}")  # everything the submission did in its sandbox, kept for forensics
-        ok, neg, rep = verify(f"{p['namespace']}.{s['decl']}", f"FormalConjectures.ErdosProblems.«{s['n']}»", s["src"], archive)
+        ok, neg, rep = verify(f"{p['namespace']}.{s['decl']}", f"FormalConjectures.ErdosProblems.«{s['n']}»", s["src"], p["pin"], archive)
         tx, unfunded = None, False
         if ok and s["n"] in paid:  # /submit only blocks after a payout, so N copies of one proof can all be pending at once
             rep += "\n\nVERIFIED BUT NOT PAID: problem already paid out"

@@ -6,7 +6,8 @@
   "namespace": "Erdos18",
   "decls": [
    "erdos_18c"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 50,
@@ -15,7 +16,8 @@
   "namespace": "Erdos50",
   "decls": [
    "erdos_50"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 52,
@@ -24,7 +26,8 @@
   "namespace": "Erdos52",
   "decls": [
    "erdos_52"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 86,
@@ -33,7 +36,8 @@
   "namespace": "Erdos86",
   "decls": [
    "erdos_86"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 99,
@@ -42,7 +46,8 @@
   "namespace": "Erdos99",
   "decls": [
    "erdos_99"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 101,
@@ -51,7 +56,8 @@
   "namespace": "Erdos101",
   "decls": [
    "erdos_101"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 104,
@@ -60,7 +66,8 @@
   "namespace": "Erdos104",
   "decls": [
    "erdos_104"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 120,
@@ -69,7 +76,8 @@
   "namespace": "Erdos120",
   "decls": [
    "erdos_120"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 159,
@@ -78,7 +86,8 @@
   "namespace": "Erdos159",
   "decls": [
    "erdos_159"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 241,
@@ -88,7 +97,8 @@
   "decls": [
    "erdos_241",
    "erdos_241.variants.generalization"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 552,
@@ -97,7 +107,8 @@
   "namespace": "Erdos552",
   "decls": [
    "erdos_552.parts.ii"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 1029,
@@ -106,7 +117,8 @@
   "namespace": "Erdos1029",
   "decls": [
    "erdos_1029"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 32,
@@ -116,7 +128,8 @@
   "decls": [
    "erdos_32",
    "erdos_32.variants.log_bound"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 647,
@@ -127,7 +140,8 @@
    "erdos_647",
    "erdos_647.variants.lim",
    "erdos_647.variants.infinite"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 7,
@@ -136,7 +150,8 @@
   "namespace": "Erdos7",
   "decls": [
    "erdos_7"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 470,
@@ -146,7 +161,8 @@
   "decls": [
    "erdos_470.parts.i",
    "erdos_470.parts.ii"
-  ]
+  ],
+  "pin": "b82b08f"
  },
  {
   "n": 1052,
@@ -155,6 +171,3330 @@
   "namespace": "Erdos1052",
   "decls": [
    "erdos_1052"
-  ]
+  ],
+  "pin": "b82b08f"
+ },
+ {
+  "n": 5,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos5",
+  "decls": [
+   "erdos_5",
+   "erdos_5.variants.limit_point_set",
+   "erdos_5.variants.dense"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 9,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos9",
+  "decls": [
+   "erdos_9"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 10,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos10",
+  "decls": [
+   "erdos_10.variants.granville_soundararajan_odd"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 11,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos11",
+  "decls": [
+   "erdos_11.variants.not_four_dvd",
+   "erdos_11.variants.two_pow_two",
+   "erdos_11.variants.all_odd"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 15,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos15",
+  "decls": [
+   "erdos_15",
+   "erdos_15.variants.prime_gaps",
+   "erdos_15.variants.weighted_prime_gaps"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 17,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos17",
+  "decls": [
+   "erdos_17"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 19,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos19",
+  "decls": [
+   "erdos_19"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 23,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos23",
+  "decls": [
+   "erdos_23"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 25,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos25",
+  "decls": [
+   "erdos_25"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 28,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos28",
+  "decls": [
+   "erdos_28"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 30,
+  "erdos_prize": 1000,
+  "payout": 5,
+  "namespace": "Erdos30",
+  "decls": [
+   "erdos_30.variants.O_one"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 40,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos40",
+  "decls": [
+   "erdos_40.variants.weaker"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 41,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos41",
+  "decls": [
+   "erdos_41"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 49,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos49",
+  "decls": [
+   "erdos_49.variants.primes_maximal"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 51,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos51",
+  "decls": [
+   "erdos_51"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 59,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos59",
+  "decls": [
+   "erdos_59.variants.big_o"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 60,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos60",
+  "decls": [
+   "erdos_60"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 62,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos62",
+  "decls": [
+   "erdos_62",
+   "erdos_62.variants.aleph0",
+   "erdos_62.variants.finite_collection",
+   "erdos_62.variants.finite_collection_aleph0",
+   "erdos_62.variants.large_girth"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 65,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos65",
+  "decls": [
+   "erdos_65.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 68,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos68",
+  "decls": [
+   "erdos_68"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 78,
+  "erdos_prize": 100,
+  "payout": 5,
+  "namespace": "Erdos78",
+  "decls": [
+   "erdos_78",
+   "erdos_78.variants.strongly_explicit"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 80,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos80",
+  "decls": [
+   "erdos_80.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 82,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos82",
+  "decls": [
+   "erdos_82"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 85,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos85",
+  "decls": [
+   "erdos_85"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 87,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos87",
+  "decls": [
+   "erdos_87.parts.i",
+   "erdos_87.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 89,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos89",
+  "decls": [
+   "erdos_89"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 100,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos100",
+  "decls": [
+   "erdos_100",
+   "erdos_100.variants.strong"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 103,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos103",
+  "decls": [
+   "erdos_103",
+   "erdos_103.variants.two_le"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 107,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos107",
+  "decls": [
+   "erdos_107"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 111,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos111",
+  "decls": [
+   "erdos_111.variants.one_add_eps"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 114,
+  "erdos_prize": 250,
+  "payout": 5,
+  "namespace": "Erdos114",
+  "decls": [
+   "erdos_114"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 124,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos124",
+  "decls": [
+   "erdos124.ne_zero"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 128,
+  "erdos_prize": 250,
+  "payout": 5,
+  "namespace": "Erdos128",
+  "decls": [
+   "erdos_128"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 132,
+  "erdos_prize": 100,
+  "payout": 5,
+  "namespace": "Erdos132",
+  "decls": [
+   "erdos_132.parts.i",
+   "erdos_132.parts.ii",
+   "erdos_132.variants.second_distance",
+   "erdos_132.variants.polynomial_count"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 137,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos137",
+  "decls": [
+   "erdos_137.variants.multiple_powerful_factors"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 138,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos138",
+  "decls": [
+   "erdos_138.variants.quotient"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 141,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos141",
+  "decls": [
+   "erdos_141",
+   "erdos_141.variants.eleven",
+   "erdos_141.variants.infinite_three",
+   "erdos_141.variants.infinite_general_case"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 143,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos143",
+  "decls": [
+   "erdos_143.variants.behrend_bound"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 145,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos145",
+  "decls": [
+   "erdos_145"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 147,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos147",
+  "decls": [
+   "erdos_147.variants.janzer_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 149,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos149",
+  "decls": [
+   "erdos_149"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 151,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos151",
+  "decls": [
+   "erdos_151",
+   "erdos_151.variants.cliqueFree_four"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 153,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos153",
+  "decls": [
+   "erdos_153"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 155,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos155",
+  "decls": [
+   "erdos_155",
+   "erdos_155.variants.sqrt_increment"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 158,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos158",
+  "decls": [
+   "erdos_158"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 162,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos162",
+  "decls": [
+   "erdos_162"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 165,
+  "erdos_prize": 250,
+  "payout": 5,
+  "namespace": "Erdos165",
+  "decls": [
+   "erdos_165.variants.conjecture",
+   "erdos_165.variants.limit_exists"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 167,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos167",
+  "decls": [
+   "erdos_167"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 169,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos169",
+  "decls": [
+   "erdos_169",
+   "erdos_169.variants.improve_half"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 197,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos197",
+  "decls": [
+   "erdos_197"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 200,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos200",
+  "decls": [
+   "erdos_200"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 201,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos201",
+  "decls": [
+   "erdos_201.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 203,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos203",
+  "decls": [
+   "erdos_203"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 208,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos208",
+  "decls": [
+   "erdos_208.parts.i",
+   "erdos_208.parts.ii",
+   "erdos_208.variants.log_bound"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 213,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos213",
+  "decls": [
+   "erdos_213"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 217,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos217",
+  "decls": [
+   "erdos_217.variants.eventually_impossible"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 218,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos218",
+  "decls": [
+   "erdos_218.variants.le",
+   "erdos_218.variants.ge",
+   "erdos_218.variants.infinite_equal_prime_gap"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 233,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos233",
+  "decls": [
+   "erdos_233"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 234,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos234",
+  "decls": [
+   "erdos_234"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 236,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos236",
+  "decls": [
+   "erdos_236"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 242,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos242",
+  "decls": [
+   "erdos_242",
+   "erdos_242.variants.schinzel_generalization"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 243,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos243",
+  "decls": [
+   "erdos_243"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 244,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos244",
+  "decls": [
+   "erdos_244"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 247,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos247",
+  "decls": [
+   "erdos_247"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 249,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos249",
+  "decls": [
+   "erdos_249"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 251,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos251",
+  "decls": [
+   "erdos_251"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 257,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos257",
+  "decls": [
+   "erdos_257"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 264,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos264",
+  "decls": [
+   "erdos_264.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 265,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos265",
+  "decls": [
+   "erdos_265.variants.limsup_gt_one"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 267,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos267",
+  "decls": [
+   "erdos_267.variants.generalisation_ratio_limit_to_infinity"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 270,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos270",
+  "decls": [
+   "erdos_270.variants.monotone"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 273,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos273",
+  "decls": [
+   "erdos_273"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 276,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos276",
+  "decls": [
+   "erdos_276"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 287,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos287",
+  "decls": [
+   "erdos_287",
+   "erdos_287.variants.prime_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 291,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos291",
+  "decls": [
+   "erdos_291.parts.i",
+   "erdos_291.variants.shiu_heuristic_asymptotic",
+   "erdos_291.variants.shiu_heuristic_density_zero"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 301,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos301",
+  "decls": [
+   "erdos_301.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 307,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos307",
+  "decls": [
+   "erdos_307"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 311,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos311",
+  "decls": [
+   "erdos_311"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 312,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos312",
+  "decls": [
+   "erdos_312"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 313,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos313",
+  "decls": [
+   "erdos_313",
+   "erdos_313.variants.primary_pseudoperfect_are_infinite"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 317,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos317",
+  "decls": [
+   "erdos_317",
+   "erdos_317.variants.claim2"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 322,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos322",
+  "decls": [
+   "erdos_322",
+   "erdos_322.variants.hypothesis_K_star"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 323,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos323",
+  "decls": [
+   "erdos_323.parts.i",
+   "erdos_323.parts.ii",
+   "erdos_323.variants.k_gt_2"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 324,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos324",
+  "decls": [
+   "erdos_324",
+   "erdos_324.variants.quintic"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 325,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos325",
+  "decls": [
+   "erdos_325",
+   "erdos_325.variants.weaker"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 327,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos327",
+  "decls": [
+   "erdos_327.parts.i",
+   "erdos_327.parts.ii",
+   "erdos_327.variants.eventual_density"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 340,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos340",
+  "decls": [
+   "erdos_340.variants.all_mem_sub"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 342,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos342",
+  "decls": [
+   "erdos_342.parts.i",
+   "erdos_342.parts.ii",
+   "erdos_342.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 345,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos345",
+  "decls": [
+   "erdos_345"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 359,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos359",
+  "decls": [
+   "erdos_359.parts.i",
+   "erdos_359.parts.ii",
+   "erdos_359.variants.isGoodFor_1_asymptotic"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 364,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos364",
+  "decls": [
+   "erdos_364",
+   "erdos_364.variants.strong"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 365,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos365",
+  "decls": [
+   "erdos_365.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 366,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos366",
+  "decls": [
+   "erdos_366",
+   "erdos_366.variants.weaker"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 367,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos367",
+  "decls": [
+   "erdos_367.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 368,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos368",
+  "decls": [
+   "erdos_368.lower_bound",
+   "erdos_368.upper_bound"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 373,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos373",
+  "decls": [
+   "erdos_373",
+   "erdos_373.variants.maximal_solution",
+   "erdos_373.variants.suranyi"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 374,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos374",
+  "decls": [
+   "erdos_374.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 375,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos375",
+  "decls": [
+   "erdos_375"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 376,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos376",
+  "decls": [
+   "erdos_376"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 377,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos377",
+  "decls": [
+   "erdos_377"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 382,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos382",
+  "decls": [
+   "erdos_382.parts.i",
+   "erdos_382.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 383,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos383",
+  "decls": [
+   "erdos_383"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 385,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos385",
+  "decls": [
+   "erdos_385.parts.i",
+   "erdos_385.parts.ii",
+   "erdos_385.variants.lb"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 386,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos386",
+  "decls": [
+   "erdos_386.variants.forall",
+   "erdos_386.variants.two"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 388,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos388",
+  "decls": [
+   "erdos_388",
+   "erdos_388.variants.general"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 389,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos389",
+  "decls": [
+   "erdos_389"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 393,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos393",
+  "decls": [
+   "erdos_393",
+   "erdos_393.variants.infinitely_often_one"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 394,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos394",
+  "decls": [
+   "erdos_394.variants.factorial_gap_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 396,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos396",
+  "decls": [
+   "erdos_396"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 404,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos404",
+  "decls": [
+   "erdos_404.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 406,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos406",
+  "decls": [
+   "erdos_406",
+   "erdos_406.variants.one_two"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 410,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos410",
+  "decls": [
+   "erdos_410"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 411,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos411",
+  "decls": [
+   "erdos_411.variants.cambie"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 413,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos413",
+  "decls": [
+   "erdos_413.parts.i",
+   "erdos_413.variants.bigOmega"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 417,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos417",
+  "decls": [
+   "erdos_417.parts.i",
+   "erdos_417.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 420,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos420",
+  "decls": [
+   "erdos_420.parts.i",
+   "erdos_420.parts.ii",
+   "erdos_420.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 422,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos422",
+  "decls": [
+   "erdos_422.variants.well_defined"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 423,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos423",
+  "decls": [
+   "erdos_423"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 425,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos425",
+  "decls": [
+   "erdos_425.parts.i",
+   "erdos_425.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 428,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos428",
+  "decls": [
+   "erdos_428"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 430,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos430",
+  "decls": [
+   "erdos_430"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 436,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos436",
+  "decls": [
+   "erdos_436.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 445,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos445",
+  "decls": [
+   "erdos_445"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 451,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos451",
+  "decls": [
+   "erdos_451.upper_bound"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 454,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos454",
+  "decls": [
+   "erdos_454"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 455,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos455",
+  "decls": [
+   "erdos_455"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 456,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos456",
+  "decls": [
+   "erdos_456.parts.i",
+   "erdos_456.parts.ii",
+   "erdos_456.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 458,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos458",
+  "decls": [
+   "erdos_458"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 460,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos460",
+  "decls": [
+   "erdos_460.parts.i",
+   "erdos_460.parts.ii",
+   "erdos_460.parts.iii",
+   "erdos_460.variants.erdos_graham",
+   "erdos_460.variants.erdos_graham_proper"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 461,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos461",
+  "decls": [
+   "erdos_461"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 462,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos462",
+  "decls": [
+   "erdos_462"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 463,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos463",
+  "decls": [
+   "erdos_463"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 467,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos467",
+  "decls": [
+   "erdos_467"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 468,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos468",
+  "decls": [
+   "erdos_468.parts.ii",
+   "erdos_468.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 471,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos471",
+  "decls": [
+   "erdos_471.variants.ulam_seed"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 472,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos472",
+  "decls": [
+   "erdos_472",
+   "erdos_472.variants.inclusive_history",
+   "erdos_472.variants.seed_three_five"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 475,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos475",
+  "decls": [
+   "erdos_475"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 478,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos478",
+  "decls": [
+   "erdos_478"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 495,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos495",
+  "decls": [
+   "erdos_495"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 500,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos500",
+  "decls": [
+   "erdos_500.variants.turan_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 507,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos507",
+  "decls": [
+   "erdos_507.variants.lower_power"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 517,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos517",
+  "decls": [
+   "erdos_517"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 529,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos529",
+  "decls": [
+   "erdos_529.parts.i",
+   "erdos_529.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 530,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos530",
+  "decls": [
+   "erdos_530.parts.ii",
+   "erdos_530.variants.alon_erdos"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 535,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos535",
+  "decls": [
+   "erdos_535",
+   "erdos_535.variants.first_open_case",
+   "erdos_535.variants.sunflower_strong"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 542,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos542",
+  "decls": [
+   "erdos_542.variants.one_add_little_o",
+   "erdos_542.variants.only_two"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 544,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos544",
+  "decls": [
+   "erdos_544.parts.i",
+   "erdos_544.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 545,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos545",
+  "decls": [
+   "erdos_545"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 554,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos554",
+  "decls": [
+   "erdos_554",
+   "erdos_554.variants.n_eq_two"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 556,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos556",
+  "decls": [
+   "erdos_556"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 560,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos560",
+  "decls": [
+   "erdos_560.variants.conlon_fox_wigderson"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 562,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos562",
+  "decls": [
+   "erdos_562"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 563,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos563",
+  "decls": [
+   "erdos_563"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 567,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos567",
+  "decls": [
+   "erdos_567.parts.i",
+   "erdos_567.parts.ii",
+   "erdos_567.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 568,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos568",
+  "decls": [
+   "erdos_568"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 572,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos572",
+  "decls": [
+   "erdos_572"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 576,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos576",
+  "decls": [
+   "erdos_576.variants.three_dimensional"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 580,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos580",
+  "decls": [
+   "erdos_580",
+   "erdos_580.variants.komlos_sos"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 597,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos597",
+  "decls": [
+   "erdos_597.variants.finite"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 600,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos600",
+  "decls": [
+   "erdos_600.parts.i",
+   "erdos_600.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 601,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos601",
+  "decls": [
+   "erdos_601.variants.universal"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 604,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos604",
+  "decls": [
+   "erdos_604.variants.sqrt_log",
+   "erdos_604.variants.average"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 617,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos617",
+  "decls": [
+   "erdos_617"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 626,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos626",
+  "decls": [
+   "erdos_626.parts.i",
+   "erdos_626.parts.ii",
+   "erdos_626.variants.h_odd_conjecture",
+   "erdos_626.variants.h_even_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 627,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos627",
+  "decls": [
+   "erdos_627"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 644,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos644",
+  "decls": [
+   "erdos_644.parts.i",
+   "erdos_644.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 653,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos653",
+  "decls": [
+   "erdos_653"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 654,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos654",
+  "decls": [
+   "erdos_654.variants.general_position_one_sub_eps",
+   "erdos_654.variants.erdos_pach"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 657,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos657",
+  "decls": [
+   "erdos_657.variants.higher_dim"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 660,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos660",
+  "decls": [
+   "erdos_660",
+   "erdos_660.variants.Er75f"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 661,
+  "erdos_prize": 50,
+  "payout": 5,
+  "namespace": "Erdos661",
+  "decls": [
+   "erdos_661",
+   "erdos_661.variants.little_o_distinct_distances"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 663,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos663",
+  "decls": [
+   "erdos_663"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 665,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos665",
+  "decls": [
+   "erdos_665"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 667,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos667",
+  "decls": [
+   "erdos_667"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 668,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos668",
+  "decls": [
+   "erdos_668.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 675,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos675",
+  "decls": [
+   "erdos_675.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 676,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos676",
+  "decls": [
+   "erdos_676.variants.selfridge_wagstaff"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 677,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos677",
+  "decls": [
+   "erdos_677"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 679,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos679",
+  "decls": [
+   "erdos_679.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 680,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos680",
+  "decls": [
+   "erdos_680.parts.i",
+   "erdos_680.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 681,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos681",
+  "decls": [
+   "erdos_681"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 685,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos685",
+  "decls": [
+   "erdos_685.parts.i",
+   "erdos_685.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 687,
+  "erdos_prize": 1000,
+  "payout": 5,
+  "namespace": "Erdos687",
+  "decls": [
+   "erdos_687.parts.iii",
+   "erdos_687.variants.maier_pomerance"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 693,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos693",
+  "decls": [
+   "erdos_693"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 695,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos695",
+  "decls": [
+   "erdos_695"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 699,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos699",
+  "decls": [
+   "erdos_699",
+   "erdos_szekeres_strengthening"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 704,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos704",
+  "decls": [
+   "erdos_704.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 711,
+  "erdos_prize": 11,
+  "payout": 5,
+  "namespace": "Erdos711",
+  "decls": [
+   "erdos_711.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 713,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos713",
+  "decls": [
+   "erdos_713.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 714,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos714",
+  "decls": [
+   "erdos_714"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 719,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos719",
+  "decls": [
+   "erdos_719"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 723,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos723",
+  "decls": [
+   "erdos_723",
+   "erdos_723.variants.eq_12"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 724,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos724",
+  "decls": [
+   "erdos_724"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 727,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos727",
+  "decls": [
+   "erdos_727"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 733,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos733",
+  "decls": [
+   "erdos_733.variants.limit_exists"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 734,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos734",
+  "decls": [
+   "erdos_734"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 738,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos738",
+  "decls": [
+   "erdos_738"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 743,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos743",
+  "decls": [
+   "erdos_743"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 749,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos749",
+  "decls": [
+   "erdos_749"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 766,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos766",
+  "decls": [
+   "erdos_766.variants.minExtremalNumber_strictMonoOn"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 768,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos768",
+  "decls": [
+   "erdos_768"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 769,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos769",
+  "decls": [
+   "erdos_769.variants.growth_rate"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 770,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos770",
+  "decls": [
+   "erdos_770.parts.i",
+   "erdos_770.parts.ii",
+   "erdos_770.parts.iii",
+   "erdos_770.variants.three"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 773,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos773",
+  "decls": [
+   "erdos_773"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 774,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos774",
+  "decls": [
+   "erdos_774"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 778,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos778",
+  "decls": [
+   "erdos_778.parts.i",
+   "erdos_778.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 779,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos779",
+  "decls": [
+   "erdos_779.variants.polynomial_bound"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 782,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos782",
+  "decls": [
+   "erdos_782.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 805,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos805",
+  "decls": [
+   "erdos_805.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 810,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos810",
+  "decls": [
+   "erdos_810"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 811,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos811",
+  "decls": [
+   "erdos_811.variants.cliques_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 812,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos812",
+  "decls": [
+   "erdos_812.parts.i",
+   "erdos_812.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 820,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos820",
+  "decls": [
+   "erdos_820"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 824,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos824",
+  "decls": [
+   "erdos_824.variants.squarefree"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 826,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos826",
+  "decls": [
+   "erdos_826"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 828,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos828",
+  "decls": [
+   "erdos_828",
+   "erdos_828.variants.lehmer_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 829,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos829",
+  "decls": [
+   "erdos_829"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 835,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos835",
+  "decls": [
+   "johnson_chromaticNumber"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 838,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos838",
+  "decls": [
+   "erdos_838.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 839,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos839",
+  "decls": [
+   "erdos_839.parts.i",
+   "erdos_839.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 849,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos849",
+  "decls": [
+   "erdos_849"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 850,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos850",
+  "decls": [
+   "erdos_850",
+   "erdos_850.variants.erdos_woods"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 852,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos852",
+  "decls": [
+   "erdos_852.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 853,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos853",
+  "decls": [
+   "erdos_853.parts.i",
+   "erdos_853.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 854,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos854",
+  "decls": [
+   "erdos_854.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 859,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos859",
+  "decls": [
+   "erdos_859"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 864,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos864",
+  "decls": [
+   "erdos_864"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 878,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos878",
+  "decls": [
+   "erdos_878.parts.vi"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 886,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos886",
+  "decls": [
+   "erdos_886"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 889,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos889",
+  "decls": [
+   "erdos_889",
+   "erdos_889.variants.general"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 890,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos890",
+  "decls": [
+   "erdos_890.parts.a",
+   "erdos_890.parts.b"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 891,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos891",
+  "decls": [
+   "erdos_891",
+   "erdos_891.variants.case_k_2"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 893,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos893",
+  "decls": [
+   "erdos_893"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 910,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos910",
+  "decls": [
+   "erdos_910.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 912,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos912",
+  "decls": [
+   "erdos_912",
+   "erdos_912.variants.tao"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 913,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos913",
+  "decls": [
+   "erdos_913",
+   "erdos_913.variants.infinite_many_8p_sq_add_one_primes"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 917,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos917",
+  "decls": [
+   "erdos_917.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 929,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos929",
+  "decls": [
+   "erdos_929.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 930,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos930",
+  "decls": [
+   "erdos_930"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 931,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos931",
+  "decls": [
+   "erdos_931.variants.exists_prime"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 932,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos932",
+  "decls": [
+   "erdos_932"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 933,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos933",
+  "decls": [
+   "erdos_933"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 935,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos935",
+  "decls": [
+   "erdos_935.parts.i",
+   "erdos_935.parts.iii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 936,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos936",
+  "decls": [
+   "erdos_936.variants.two_pow_add_one",
+   "erdos_936.variants.two_pow_sub_one",
+   "erdos_936.variants.factorial_add_one",
+   "erdos_936.variants.factorial_sub_one"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 938,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos938",
+  "decls": [
+   "erdos_938"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 939,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos939",
+  "decls": [
+   "erdos_939"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 940,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos940",
+  "decls": [
+   "erdos_940",
+   "erdos_940.variants.three_cubes"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 942,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos942",
+  "decls": [
+   "erdos_942"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 945,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos945",
+  "decls": [
+   "erdos_945",
+   "erdos_945.variants.constant"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 949,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos949",
+  "decls": [
+   "erdos_949"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 950,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos950",
+  "decls": [
+   "erdos_950.parts.i",
+   "erdos_950.parts.ii",
+   "erdos_950.parts.iii",
+   "erdos_950.variants.weaker_pi",
+   "erdos_950.variants.sum_primes"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 951,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos951",
+  "decls": [
+   "erdos_951"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 954,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos954",
+  "decls": [
+   "erdos_954",
+   "erdos_954.variants.upper"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 955,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos955",
+  "decls": [
+   "erdos_955"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 962,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos962",
+  "decls": [
+   "erdos_962"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 963,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos963",
+  "decls": [
+   "erdos_963.parts.ii",
+   "erdos_963.variants.positive"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 971,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos971",
+  "decls": [
+   "erdos_971"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 972,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos972",
+  "decls": [
+   "erdos_972"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 976,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos976",
+  "decls": [
+   "erdos_976.parts.i",
+   "erdos_976.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 977,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos977",
+  "decls": [
+   "erdos_977.variants.factorial"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 979,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos979",
+  "decls": [
+   "erdos_979"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 982,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos982",
+  "decls": [
+   "erdos_982"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1003,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1003",
+  "decls": [
+   "erdos_1003",
+   "erdos_1003.variants.Icc"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1004,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1004",
+  "decls": [
+   "erdos_1004"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1013,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1013",
+  "decls": [
+   "erdos_1013.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1030,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1030",
+  "decls": [
+   "erdos_1030"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1035,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1035",
+  "decls": [
+   "erdos_1035"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1039,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1039",
+  "decls": [
+   "erdos_1039"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1045,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1045",
+  "decls": [
+   "erdos_1045.variants.odd",
+   "erdos_1045.variants.odd_limit"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1049,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1049",
+  "decls": [
+   "erdos_1049"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1053,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1053",
+  "decls": [
+   "erdos_1053",
+   "erdos_1053.variants.guy"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1056,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1056",
+  "decls": [
+   "erdos_1056",
+   "erdos_1056.variants.noll_simmons"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1059,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1059",
+  "decls": [
+   "erdos_1059"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1060,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1060",
+  "decls": [
+   "erdos_1060.parts.i",
+   "erdos_1060.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1065,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1065",
+  "decls": [
+   "erdos_1065.parts.i",
+   "erdos_1065.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1072,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1072",
+  "decls": [
+   "erdos_1072.parts.i",
+   "erdos_1072.parts.ii",
+   "erdos_1072.variants.littleo"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1073,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1073",
+  "decls": [
+   "erdos_1073"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1074,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1074",
+  "decls": [
+   "erdos_1074.variants.EHSNumbers_one"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1082,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1082",
+  "decls": [
+   "erdos_1082.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1083,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1083",
+  "decls": [
+   "erdos_1083"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1085,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1085",
+  "decls": [
+   "erdos_1085.variants.upper_d3"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1087,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1087",
+  "decls": [
+   "erdos_1087"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1093,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1093",
+  "decls": [
+   "erdos_1093.parts.i",
+   "erdos_1093.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1094,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1094",
+  "decls": [
+   "erdos_1094"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1095,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1095",
+  "decls": [
+   "erdos_1095.variants.ratio_limsup",
+   "erdos_1095.variants.ratio_liminf"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1101,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1101",
+  "decls": [
+   "erdos_1101.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1107,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1107",
+  "decls": [
+   "erdos_1107"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1109,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1109",
+  "decls": [
+   "erdos_1109",
+   "erdos_1109.variants.polylog"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1113,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1113",
+  "decls": [
+   "erdos_1113",
+   "erdos_1113.variants.filaseta_finch_kozek"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1117,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1117",
+  "decls": [
+   "erdos_1117.part.b"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1120,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1120",
+  "decls": [
+   "erdos_1120.variants.tendsto_top"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1122,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1122",
+  "decls": [
+   "erdos_1122"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1135,
+  "erdos_prize": 500,
+  "payout": 5,
+  "namespace": "Erdos1135",
+  "decls": [
+   "erdos_1135"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1137,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1137",
+  "decls": [
+   "erdos_1137"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1142,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1142",
+  "decls": [
+   "erdos_1142"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1146,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1146",
+  "decls": [
+   "erdos_1146"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1154,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1154",
+  "decls": [
+   "erdos_1154.parts.i",
+   "erdos_1154.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1155,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1155",
+  "decls": [
+   "erdos_1155.parts.i",
+   "erdos_1155.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1156,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1156",
+  "decls": [
+   "erdos_1156.parts.i",
+   "erdos_1156.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1157,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1157",
+  "decls": [
+   "erdos_1157.variants.brown_erdos_sos"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1158,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1158",
+  "decls": [
+   "erdos_1158"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1159,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1159",
+  "decls": [
+   "erdos_1159"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1160,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1160",
+  "decls": [
+   "erdos_1160",
+   "erdos_1160.variants.sum"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1174,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1174",
+  "decls": [
+   "erdos_1174.parts.i",
+   "erdos_1174.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1178,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1178",
+  "decls": [
+   "erdos_1178"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1180,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1180",
+  "decls": [
+   "erdos_1180.variants.optimal"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1181,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1181",
+  "decls": [
+   "erdos_1181"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1182,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1182",
+  "decls": [
+   "erdos_1182.variants.brandt_expects"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1184,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1184",
+  "decls": [
+   "erdos_1184"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1186,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1186",
+  "decls": [
+   "erdos_1186.variants.prs_conjecture"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1191,
+  "erdos_prize": 1000,
+  "payout": 5,
+  "namespace": "Erdos1191",
+  "decls": [
+   "erdos_1191.parts.i",
+   "erdos_1191.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1192,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1192",
+  "decls": [
+   "erdos_1192"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1200,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1200",
+  "decls": [
+   "erdos_1200",
+   "erdos_1200.variants.small_sieve"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1203,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1203",
+  "decls": [
+   "erdos_1203"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1204,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1204",
+  "decls": [
+   "erdos_1204.parts.i"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1206,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1206",
+  "decls": [
+   "erdos_1206.parts.i",
+   "erdos_1206.parts.ii"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1210,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1210",
+  "decls": [
+   "erdos_1210",
+   "erdos_1210.variants.er80_correction"
+  ],
+  "pin": "d3dbc6f"
+ },
+ {
+  "n": 1218,
+  "erdos_prize": 0,
+  "payout": 5,
+  "namespace": "Erdos1218",
+  "decls": [
+   "erdos_1218"
+  ],
+  "pin": "d3dbc6f"
  }
 ]

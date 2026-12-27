@@ -28,7 +28,7 @@ create)
 push)
   ssh -o StrictHostKeyChecking=accept-new ubuntu@"$IP" 'mkdir -p board/bounty board/secret && cloud-init status --wait >/dev/null'
   scp -q app.py key.pub Caddyfile board.service ubuntu@"$IP":board/
-  scp -q bounty/problems.json ubuntu@"$IP":board/bounty/ && scp -q secret/worker.token ubuntu@"$IP":board/secret/
+  scp -q bounty/problems.json bounty/pins.json ubuntu@"$IP":board/bounty/ && scp -q secret/worker.token ubuntu@"$IP":board/secret/
   scp -q notify.py notify.service notify.timer ubuntu@"$IP":board/
   ssh ubuntu@"$IP" "printf 'TOPIC=$TOPIC\nVERIFIER=${VID:-}\nAWS_DEFAULT_REGION=us-east-1\n' > board/board.env \
     && sudo cp board/notify.service board/notify.timer /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now notify.timer \
@@ -57,7 +57,7 @@ create-verifier)
   AMI=$(aws ssm get-parameter --name /aws/service/canonical/ubuntu/server/24.04/stable/current/arm64/hvm/ebs-gp3/ami-id --query Parameter.Value --output text)
   VID=$(aws ec2 run-instances --image-id "$AMI" --instance-type t4g.large --key-name board --security-group-ids "$VSG" \
     --iam-instance-profile Name=verifier-instance --user-data 'file://verifier-userdata.sh' \
-    --block-device-mappings 'DeviceName=/dev/sda1,Ebs={VolumeSize=40,VolumeType=gp3}' \
+    --block-device-mappings 'DeviceName=/dev/sda1,Ebs={VolumeSize=64,VolumeType=gp3}' \
     --tag-specifications 'ResourceType=instance,Tags=[{Key=Name,Value=verifier}]' --query 'Instances[0].InstanceId' --output text)
   aws iam put-role-policy --role-name board-instance --policy-name start-verifier --policy-document \
     "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Action\":\"ec2:StartInstances\",\"Resource\":\"arn:aws:ec2:us-east-1:$ACCOUNT:instance/$VID\"}]}"
@@ -69,10 +69,12 @@ push-verifier)
   VIP=$(aws ec2 describe-instances --instance-ids "$VID" --query 'Reservations[0].Instances[0].PublicIpAddress' --output text)
   until ssh -o StrictHostKeyChecking=accept-new -o ConnectTimeout=5 ubuntu@"$VIP" true 2>/dev/null; do sleep 5; done
   ssh ubuntu@"$VIP" 'mkdir -p board/bounty/judge; cloud-init status --wait >/dev/null || true'
-  scp -q bounty/verify.py bounty/worker.py bounty/test_verify.py bounty/problems.json ubuntu@"$VIP":board/bounty/
-  scp -q bounty/judge/Judge.lean bounty/judge/lakefile.toml bounty/judge/lean-toolchain ubuntu@"$VIP":board/bounty/judge/
+  scp -q bounty/verify.py bounty/worker.py bounty/test_verify.py bounty/problems.json bounty/pins.json ubuntu@"$VIP":board/bounty/
+  scp -q bounty/judge/Judge.lean bounty/judge/lakefile.toml ubuntu@"$VIP":board/bounty/judge/
   scp -q verifier.service ubuntu@"$VIP":board/
-  ssh ubuntu@"$VIP" "cd board/bounty/judge && ~/.elan/bin/lake build 2>&1 | tail -1 \
+  ssh ubuntu@"$VIP" "cd board/bounty && python3 -c 'import json; [print(k, v[\"lean\"]) for k, v in json.load(open(\"pins.json\")).items()]' | while read pin lean; do \
+      mkdir -p judges/\$pin && cp judge/Judge.lean judge/lakefile.toml judges/\$pin/ && echo leanprover/lean4:v\$lean > judges/\$pin/lean-toolchain \
+      && (cd judges/\$pin && ~/.elan/bin/lake build </dev/null 2>&1 | tail -1); done \
     && sudo cp ~/board/verifier.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now verifier && sudo systemctl restart verifier"
   ;;
 esac

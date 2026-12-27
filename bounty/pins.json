@@ -1,0 +1,12 @@
+{
+ "b82b08f": {
+  "commit": "b82b08faa9006484021c12005ab41287fb2ffb69",
+  "lean": "4.33.1",
+  "dir": "formal-conjectures"
+ },
+ "d3dbc6f": {
+  "commit": "d3dbc6f0a6e87ee69238d653b045db30ca5a6c63",
+  "lean": "4.36.0",
+  "dir": "formal-conjectures-2026-12"
+ }
+}

@@ -1,4 +1,4 @@
-"""Adversarial cases for verify.py. Run: python3 bounty/test_verify.py  (SANDBOX=none on macOS). ~5 min: each case
+"""Adversarial cases for verify.py. Run: python3 bounty/test_verify.py <pin>  (SANDBOX=none on macOS). ~5 min: each case
 loads Mathlib oleans twice. Every case that must fail is a way someone tried, or could try, to get paid without a proof."""
 
 import sys
@@ -64,9 +64,10 @@ CASES = [
 if __name__ == "__main__":
     import os
 
+    pin = sys.argv[1]
     failed = 0
     for name, (decl, module), want, src in CASES:
-        ok, neg, rep = verify(decl, module, src)
+        ok, neg, rep = verify(decl, module, src, pin)
         good = (ok, neg) == want
         if name == "initialize-no-run":
             good = good and not os.path.exists("/tmp/zzz_pwned")
