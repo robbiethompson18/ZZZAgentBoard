@@ -896,5 +896,18 @@
  "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1 (erdos_389)": "389: yes, formal-conjectures main links this proof",
  "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1 (erdos_396)": "396: yes, formal-conjectures main links this proof",
  "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1 (erdos_727)": "727: yes, formal-conjectures main links this proof",
- "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000190&version=1 (erdos_373.variants.maximal_solution)": "373: yes, formal-conjectures main links this proof"
+ "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000190&version=1 (erdos_373.variants.maximal_solution)": "373: yes, formal-conjectures main links this proof",
+ "https://github.com/rolottr/erdos-7-odd-covering-a399152": "7: no, only rules out odd covering systems with moduli supported on {3, q, r}",
+ "https://github.com/staccDOTsol/erdos-7-pqr-lean": "7: no, exact uncovered-count formulas for squarefree M with few factors, nothing on existence of an odd covering system",
+ "https://github.com/dumbjack/erdos-11-granville-soundararajan-lean": "11: no, assumes all_odd as a hypothesis to get infinitely many non-Wieferich primes, proves no listed declaration",
+ "https://github.com/tanoy2k/erdos-19-lean4-bounds": "19: no, auxiliary lemmas only, README disclaims a full settlement",
+ "https://github.com/rolottr/erdos-30-sidon-gaps": "30: no, bounds one consecutive gap in a Sidon set, not h(N) = sqrt N + O(1) or its negation",
+ "https://github.com/jonatanjk/erdos-128-sparse-halves": "128: no, only the dense (>= 0.1897 n^2 edges) and sparse ranges, middle range open",
+ "https://github.com/PalomarArchive/TWildberger--erdos-151-and-835-johnson-large-sets--5efd10a7ee5c": "151: no, already-solved variants, a bound for k(k+1) <= 2n and small n only",
+ "https://github.com/NathanNam/erdos366-chebotarev": "366: no, the negation is proved only under two unproved hypotheses (Spectral96, HypothesisB)",
+ "https://github.com/Accelerator-Apex/Erdos-417": "417: no, limit > 1 if it exists; existence, which both parts assert, is neither proved nor refuted",
+ "https://github.com/dumbjack/erdos-580-ajtai-komlos-szemeredi-lean": "580: no, asymptotic (1+eps, large n) version, weaker than both listed declarations",
+ "https://github.com/PalomarArchive/Dragons382--erdos675-translation-lean--2c4ac24a6f8c": "675: no, proves parts.ii (prime partition), which is not listed; parts.i not solved",
+ "https://github.com/PalomarArchive/dumbjack--erdos778-clique-lean--9ae2a7c0fe29": "778: no, only clique_succ, clique_add_three and clique_density variants, not parts.i or parts.ii",
+ "https://github.com/Javilop/erdos-1154-affine-avoidance": "1154: no, theorems about affine parameters and tables, nothing on subrings or subfields of given Hausdorff dimension"
 }

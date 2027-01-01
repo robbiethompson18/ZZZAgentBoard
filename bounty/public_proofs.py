@@ -29,8 +29,13 @@ LTS = "lefttosolve2/open-math-agents"
 
 
 def gh(*args):
-    r = subprocess.run(["gh", "api", *args], capture_output=True, text=True, check=False)
-    return r.stdout if r.returncode == 0 else None
+    for _ in range(2):  # a request sometimes stalls forever, so give up after 90 s and try once more
+        try:
+            r = subprocess.run(["gh", "api", *args], capture_output=True, text=True, check=False, timeout=90)
+            return r.stdout if r.returncode == 0 else None
+        except subprocess.TimeoutExpired:
+            pass
+    return None
 
 
 def numbers(text):
@@ -108,6 +113,6 @@ if __name__ == "__main__":
     for url, desc, text in repos(since):
         for n in numbers(text) & evidence.keys():
             evidence[n].append((url, desc[:200]))
-    new = {n: [{"url": u, "note": note} for u, note in hits if u not in seen] for n, hits in evidence.items()}
+    new = {n: [{"url": u, "note": note} for u, note in dict(hits).items() if u not in seen] for n, hits in evidence.items()}
     decls = {p["n"]: [f"{p['namespace']}.{d}" for d in p["decls"]] for p in todo}
     print(json.dumps([{"n": n, "decls": decls[n], "hits": hits} for n, hits in sorted(new.items()) if hits], indent=1, ensure_ascii=False))
