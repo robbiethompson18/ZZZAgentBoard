@@ -22,12 +22,13 @@
  {
   "n": 52,
   "erdos_prize": 250,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos52",
   "decls": [
    "erdos_52"
   ],
-  "pin": "b82b08f"
+  "pin": "b82b08f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000108&version=1"
  },
  {
   "n": 86,
@@ -42,12 +43,13 @@
  {
   "n": 99,
   "erdos_prize": 100,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos99",
   "decls": [
    "erdos_99"
   ],
-  "pin": "b82b08f"
+  "pin": "b82b08f",
+  "public_proof": "https://github.com/HAClinton/erdos99-lean"
  },
  {
   "n": 101,
@@ -156,13 +158,14 @@
  {
   "n": 470,
   "erdos_prize": 10,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos470",
   "decls": [
    "erdos_470.parts.i",
    "erdos_470.parts.ii"
   ],
-  "pin": "b82b08f"
+  "pin": "b82b08f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos470.erdos_470.parts.ii.lean"
  },
  {
   "n": 1052,
@@ -343,12 +346,13 @@
  {
   "n": 60,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos60",
   "decls": [
    "erdos_60"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000059&version=1"
  },
  {
   "n": 62,
@@ -408,12 +412,13 @@
  {
   "n": 82,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos82",
   "decls": [
    "erdos_82"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/luyongchun339-shu/Erdos82-Regular-Induced-Subgraphs-Lean4/blob/HEAD/lean/Erdos82PFR.lean"
  },
  {
   "n": 85,
@@ -439,12 +444,13 @@
  {
   "n": 89,
   "erdos_prize": 500,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos89",
   "decls": [
    "erdos_89"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/Leeham06972452/erdos-89"
  },
  {
   "n": 100,
@@ -534,12 +540,13 @@
  {
   "n": 137,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos137",
   "decls": [
    "erdos_137.variants.multiple_powerful_factors"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/saasom--erdos-137-multiple-powerful--ebd769040496"
  },
  {
   "n": 138,
@@ -577,12 +584,13 @@
  {
   "n": 145,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos145",
   "decls": [
    "erdos_145"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/dumbjack--erdos-145-lean--83714bd42f8f"
  },
  {
   "n": 147,
@@ -691,12 +699,13 @@
  {
   "n": 197,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos197",
   "decls": [
    "erdos_197"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/gggggguannau-ux/erdos-197-lean"
  },
  {
   "n": 200,
@@ -731,14 +740,15 @@
  {
   "n": 208,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos208",
   "decls": [
    "erdos_208.parts.i",
    "erdos_208.parts.ii",
    "erdos_208.variants.log_bound"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000061"
  },
  {
   "n": 213,
@@ -979,12 +989,13 @@
  {
   "n": 311,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos311",
   "decls": [
    "erdos_311"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/BarkaszPeter/erdos-311-reciprocal-subset-sums"
  },
  {
   "n": 312,
@@ -1044,13 +1055,14 @@
  {
   "n": 324,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos324",
   "decls": [
    "erdos_324",
    "erdos_324.variants.quintic"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000013&version=2"
  },
  {
   "n": 325,
@@ -1100,12 +1112,13 @@
  {
   "n": 345,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos345",
   "decls": [
    "erdos_345"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/Ghuffy1/erdos345/blob/HEAD/Erdos345/Conclusion.lean"
  },
  {
   "n": 359,
@@ -1122,13 +1135,14 @@
  {
   "n": 364,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos364",
   "decls": [
    "erdos_364",
    "erdos_364.variants.strong"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/saasom--erdos-364-strong--e734fdb2ded1/blob/HEAD/Erdos364Solution.lean"
  },
  {
   "n": 365,
@@ -1154,12 +1168,13 @@
  {
   "n": 367,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos367",
   "decls": [
    "erdos_367.parts.i"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000058"
  },
  {
   "n": 368,
@@ -1175,24 +1190,26 @@
  {
   "n": 373,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos373",
   "decls": [
    "erdos_373",
    "erdos_373.variants.maximal_solution",
    "erdos_373.variants.suranyi"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022"
  },
  {
   "n": 374,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos374",
   "decls": [
    "erdos_374.parts.ii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/jon-hartley/erdos374-palomar/blob/HEAD/Solution.lean"
  },
  {
   "n": 375,
@@ -1282,23 +1299,25 @@
  {
   "n": 389,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos389",
   "decls": [
    "erdos_389"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
  },
  {
   "n": 393,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos393",
   "decls": [
    "erdos_393",
    "erdos_393.variants.infinitely_often_one"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/markprizmic1-source/erdos393-lean"
  },
  {
   "n": 394,
@@ -1313,12 +1332,13 @@
  {
   "n": 396,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos396",
   "decls": [
    "erdos_396"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
  },
  {
   "n": 404,
@@ -1386,14 +1406,15 @@
  {
   "n": 420,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos420",
   "decls": [
    "erdos_420.parts.i",
    "erdos_420.parts.ii",
    "erdos_420.parts.iii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/plasma-ai/erdos-420"
  },
  {
   "n": 422,
@@ -1449,12 +1470,13 @@
  {
   "n": 436,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos436",
   "decls": [
    "erdos_436.parts.ii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000112"
  },
  {
   "n": 445,
@@ -1469,12 +1491,13 @@
  {
   "n": 451,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos451",
   "decls": [
    "erdos_451.upper_bound"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/sesco-llc/erdos-451/blob/HEAD/lean/shared/Erdos451.lean"
  },
  {
   "n": 454,
@@ -1489,12 +1512,13 @@
  {
   "n": 455,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos455",
   "decls": [
    "erdos_455"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/H0W4RD-dev/erdos-455-proof/blob/HEAD/Lean/Theorem455.lean"
  },
  {
   "n": 456,
@@ -1545,12 +1569,13 @@
  {
   "n": 462,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos462",
   "decls": [
    "erdos_462"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/ad-he-nx--erdos-462-lean--391fd229b378/blob/HEAD/Erdos462Solution.lean"
  },
  {
   "n": 463,
@@ -1648,22 +1673,24 @@
  {
   "n": 507,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos507",
   "decls": [
    "erdos_507.variants.lower_power"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/max-otc/crx-erdos-507/blob/HEAD/Solution.lean"
  },
  {
   "n": 517,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos517",
   "decls": [
    "erdos_517"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos517.erdos_517.lean"
  },
  {
   "n": 529,
@@ -1690,25 +1717,27 @@
  {
   "n": 535,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos535",
   "decls": [
    "erdos_535",
    "erdos_535.variants.first_open_case",
    "erdos_535.variants.sunflower_strong"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/plasma-ai--erdos-535--21e28209caff/blob/HEAD/Solution.lean"
  },
  {
   "n": 542,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos542",
   "decls": [
    "erdos_542.variants.one_add_little_o",
    "erdos_542.variants.only_two"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/ckirman01/erdos_542_only_two/blob/HEAD/Erdos542.lean"
  },
  {
   "n": 544,
@@ -1745,12 +1774,13 @@
  {
   "n": 556,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos556",
   "decls": [
    "erdos_556"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/AlexxRussell/erdos-556"
  },
  {
   "n": 560,
@@ -1765,12 +1795,13 @@
  {
   "n": 562,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos562",
   "decls": [
    "erdos_562"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/zdoorr/Erdos562/blob/HEAD/Erdos562.lean"
  },
  {
   "n": 563,
@@ -1785,14 +1816,15 @@
  {
   "n": 567,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos567",
   "decls": [
    "erdos_567.parts.i",
    "erdos_567.parts.ii",
    "erdos_567.parts.iii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/spiderduckpig/erdos-567"
  },
  {
   "n": 568,
@@ -1880,12 +1912,13 @@
  {
   "n": 617,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos617",
   "decls": [
    "erdos_617"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/H0W4RD-dev/erdos-617-proof/blob/HEAD/Lean/Erdos617.lean"
  },
  {
   "n": 626,
@@ -2151,12 +2184,13 @@
  {
   "n": 713,
   "erdos_prize": 500,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos713",
   "decls": [
    "erdos_713.parts.ii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos713.erdos_713.parts.ii.lean"
  },
  {
   "n": 714,
@@ -2202,12 +2236,13 @@
  {
   "n": 727,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos727",
   "decls": [
    "erdos_727"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
  },
  {
   "n": 733,
@@ -2272,12 +2307,13 @@
  {
   "n": 768,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos768",
   "decls": [
    "erdos_768"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/MyOrgIA/erdos-768-replay"
  },
  {
   "n": 769,
@@ -2292,7 +2328,7 @@
  {
   "n": 770,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos770",
   "decls": [
    "erdos_770.parts.i",
@@ -2300,17 +2336,19 @@
    "erdos_770.parts.iii",
    "erdos_770.variants.three"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/max-otc/crx-erdos-770"
  },
  {
   "n": 773,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos773",
   "decls": [
    "erdos_773"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos773.erdos_773.lean"
  },
  {
   "n": 774,
@@ -2346,12 +2384,13 @@
  {
   "n": 782,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos782",
   "decls": [
    "erdos_782.parts.i"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/PalomarArchive/max-otc--crx-erdos-782--0c1252bf2d7e"
  },
  {
   "n": 805,
@@ -2407,12 +2446,13 @@
  {
   "n": 824,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos824",
   "decls": [
    "erdos_824.variants.squarefree"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/markprizmic1-source/erdos824-squarefree-lean/blob/HEAD/Erdos824/Squarefree.lean"
  },
  {
   "n": 826,
@@ -2489,13 +2529,14 @@
  {
   "n": 850,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos850",
   "decls": [
    "erdos_850",
    "erdos_850.variants.erdos_woods"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/Morpheusfft/erdos366-lean-formalizations/blob/HEAD/abc_conjectures/ClassicalConjecturesFromABC.lean"
  },
  {
   "n": 852,
@@ -2531,12 +2572,13 @@
  {
   "n": 859,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos859",
   "decls": [
    "erdos_859"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos859.erdos_859.lean"
  },
  {
   "n": 864,
@@ -2561,12 +2603,13 @@
  {
   "n": 886,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos886",
   "decls": [
    "erdos_886"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/max-otc/crx-erdos-886/blob/HEAD/Solution.lean"
  },
  {
   "n": 889,
@@ -2706,18 +2749,19 @@
  {
   "n": 935,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos935",
   "decls": [
    "erdos_935.parts.i",
    "erdos_935.parts.iii"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000130"
  },
  {
   "n": 936,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos936",
   "decls": [
    "erdos_936.variants.two_pow_add_one",
@@ -2725,7 +2769,8 @@
    "erdos_936.variants.factorial_add_one",
    "erdos_936.variants.factorial_sub_one"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/shoebyron/erdos-936"
  },
  {
   "n": 938,
@@ -2740,12 +2785,13 @@
  {
   "n": 939,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos939",
   "decls": [
    "erdos_939"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/dumbjack/erdos-939-lean/blob/HEAD/layers/r31/closure/src/R31Closure.lean"
  },
  {
   "n": 940,
@@ -2889,12 +2935,13 @@
  {
   "n": 977,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos977",
   "decls": [
    "erdos_977.variants.factorial"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/max-otc/crx-erdos-977"
  },
  {
   "n": 979,
@@ -3023,12 +3070,13 @@
  {
   "n": 1059,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos1059",
   "decls": [
    "erdos_1059"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos1059.erdos_1059.lean"
  },
  {
   "n": 1060,
@@ -3221,12 +3269,13 @@
  {
   "n": 1122,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos1122",
   "decls": [
    "erdos_1122"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/cetagostini/erdos-1122-lean"
  },
  {
   "n": 1135,
@@ -3334,13 +3383,14 @@
  {
   "n": 1160,
   "erdos_prize": 0,
-  "payout": 5,
+  "payout": 1,
   "namespace": "Erdos1160",
   "decls": [
    "erdos_1160",
    "erdos_1160.variants.sum"
   ],
-  "pin": "d3dbc6f"
+  "pin": "d3dbc6f",
+  "public_proof": "https://github.com/zdoorr/erdos-1160-lean/blob/HEAD/Dyadic1160/Main.lean"
  },
  {
   "n": 1174,
